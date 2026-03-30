@@ -25,3 +25,6 @@ where = ["src"]
 [tool.pytest.ini_options]
 markers = ["network: tests that require network access"]
 asyncio_mode = "auto"
+
+[tool.ruff]
+extend = "../core/python/ruff.toml"

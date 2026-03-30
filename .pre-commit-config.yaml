@@ -1,0 +1,18 @@
+# Pre-commit config for Python projects in c:\ai
+# Copy this file to your project root as .pre-commit-config.yaml
+# Then run: pre-commit install
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.15.8
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format
+  - repo: local
+    hooks:
+      - id: pyright
+        name: pyright type checking
+        entry: pyright
+        language: system
+        types: [python]
+        pass_filenames: false
